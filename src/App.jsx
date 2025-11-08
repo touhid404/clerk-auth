@@ -11,39 +11,39 @@ import { motion } from "framer-motion";
 const App = () => {
   const { isSignedIn, user } = useUser();
 
-  useEffect(() => {
-    if (isSignedIn) {
-      toast.success(`Welcome back, ${user?.firstName || "User"}! 🎉`, {
-        style: {
-          borderRadius: "10px",
-          background: "#1e293b",
-          color: "#fff",
-          border: "1px solid #4f46e5",
-        },
-        iconTheme: {
-          primary: "#22c55e",
-          secondary: "#fff",
-        },
-      });
-    } else {
-      toast("You have logged out. 👋", {
-       style: {
-          borderRadius: "10px",
-          background: "#1e293b",
-          color: "#fff",
-          border: "1px solid #4f46e5",
-        },
-        iconTheme: {
-          primary: "#22c55e",
-          secondary: "#fff",
-        },
-      });
-    }
-  }, [isSignedIn]);
+  // useEffect(() => {
+  //   if (isSignedIn) {
+  //     toast.success(`Welcome back, ${user?.firstName || "User"}! 🎉`, {
+  //       style: {
+  //         borderRadius: "10px",
+  //         background: "#1e293b",
+  //         color: "#fff",
+  //         border: "1px solid #4f46e5",
+  //       },
+  //       iconTheme: {
+  //         primary: "#22c55e",
+  //         secondary: "#fff",
+  //       },
+  //     });
+  //   } else {
+  //     toast("You have logged out. 👋", {
+  //      style: {
+  //         borderRadius: "10px",
+  //         background: "#1e293b",
+  //         color: "#fff",
+  //         border: "1px solid #4f46e5",
+  //       },
+  //       iconTheme: {
+  //         primary: "#22c55e",
+  //         secondary: "#fff",
+  //       },
+  //     });
+  //   }
+  // }, [isSignedIn]);
 
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-gradient-to-br from-indigo-100 via-white to-emerald-100 p-4">
-      <Toaster position="bottom-center" reverseOrder={false} />
+      {/* <Toaster position="bottom-center" reverseOrder={false} /> */}
 
       {!isSignedIn ? (
         <motion.div
